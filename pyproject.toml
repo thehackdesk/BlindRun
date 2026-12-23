@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blindrun"
+version = "1.0.0"
+description = "X-ray any script before you run it — offline, defensive, plain language"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+blindrun = "blindrun:main"
+
+[tool.setuptools]
+py-modules = ["blindrun"]

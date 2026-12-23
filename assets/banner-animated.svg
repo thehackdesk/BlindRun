@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1e1033"/></linearGradient></defs>
+<rect width="1200" height="420" rx="28" fill="url(#g)"/>
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}} .pulse{animation:p 2.4s ease-in-out infinite} @keyframes p{0%,100%{opacity:.55}50%{opacity:1}}</style>
+<circle class="pulse" cx="1080" cy="80" r="42" fill="none" stroke="#f472b6" stroke-width="6"/>
+<text x="48" y="82" fill="#fff" font-family="sans-serif" font-size="54" font-weight="bold">🛑 BlindRun</text>
+<text x="48" y="122" fill="#c4b5fd" font-family="sans-serif" font-size="25">X-ray any script before you run it — offline, defensive, plain language.</text><text x="48" y="150" fill="#fda4af" font-family="monospace" font-size="21">curl … | sudo bash   →   DANGER 48/100</text><text x="48" y="184" fill="#e2e8f0" font-family="monospace" font-size="21">credential hunt · persistence · hidden payloads</text><text x="48" y="218" fill="#6ee7b7" font-family="monospace" font-size="21">nothing is executed. ever.</text></svg>

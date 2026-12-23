@@ -67,7 +67,7 @@ Real output:
 
 ## Built for the attacks happening right now
 
-- **Fake agent skills (Dec 2026):** thousands of malicious AI-agent skills
+- **Fake agent skills:** thousands of malicious AI-agent skills
   impersonated popular ones and told the agent to run a bundled
   “diagnostics” script on install, printing a fake `status: ok` while an
   infostealer loaded. BlindRun scans a whole skill folder before install:
